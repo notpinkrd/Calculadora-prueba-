@@ -11,7 +11,10 @@ elif o == 2:
 elif o == 3:
     print(a*b)
 elif o == 4:
-    print(a/b)
+    if b == 0:
+        print("No se puede dividir entre 0")
+    else:
+        print(a/b)
 else:
     print("Opcion invalidad")
 
